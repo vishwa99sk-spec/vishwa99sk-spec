@@ -16,7 +16,7 @@
 
 ## <code>> whoami</code>
 
-- 🔭 Here's my <a href="https://vishwaportfolio99.netlify.app/">portfolio</a>
+- 🔭 Here's my <a href="https://vishwa-portfolio-1.vercel.app/">Portfolio</a>
 - 🌱 I'm currently learning **DSA** and integrating **AI** into my workflow
 - 🎓 Engineering at Jeppiaar Institute of Technology
 - 💪 Solving LeetCode problems daily
